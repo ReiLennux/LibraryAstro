@@ -1,4 +1,4 @@
-# 📖 LibraryAstro — Biblioteca web con Astro, Vue y Tailwind
+# LibraryAstro — Biblioteca web con Astro, Vue y Tailwind
 
 <div align="center">
 
@@ -15,13 +15,13 @@
 
 ---
 
-## 📖 Descripción
+## Descripción
 
 LibraryAstro es una aplicación web con enfoque pixel-art que permite listar y consultar libros y autores, y crear nuevos registros mediante formularios. Las páginas se construyen con Astro en modo servidor y las secciones interactivas se implementan como islas de Vue. Las peticiones HTTP se hacen directamente desde los componentes Vue contra los servicios `AutorLibro` y `LibroMaterial`.
 
 ---
 
-## ✨ Características destacadas
+## Características destacadas
 
 - **Catálogo de libros**: página principal con listado de libros y acceso directo al detalle.
 - **Detalle por ID**: ruta dinámica para consultar un libro por `libreriaMateriaId`.
@@ -34,7 +34,7 @@ LibraryAstro es una aplicación web con enfoque pixel-art que permite listar y c
 
 ---
 
-## 🏗️ Arquitectura y estructura
+## Arquitectura y estructura
 
 ```text
 src/
@@ -70,7 +70,7 @@ src/
 
 ---
 
-## 🗺️ Rutas
+## Rutas
 
 | Ruta | Página | Descripción |
 | --- | --- | --- |
@@ -83,7 +83,7 @@ src/
 
 ---
 
-## 🔌 API y configuración
+## API y configuración
 
 Las URL están escritas directamente en los componentes; no hay variables de entorno ni capa de servicios centralizada.
 
@@ -105,7 +105,7 @@ Para apuntar a otra API, edita las URL en los seis componentes listados.
 
 ---
 
-## 🛠️ Tecnologías principales
+## Tecnologías principales
 
 - Astro 5 con `output: 'server'`.
 - Vue 3 mediante `@astrojs/vue`.
@@ -117,7 +117,7 @@ Para apuntar a otra API, edita las URL en los seis componentes listados.
 
 ---
 
-## ⚙️ Configuración y ejecución local
+## Configuración y ejecución local
 
 ### 1. Requisitos previos
 
@@ -150,7 +150,7 @@ Astro inicia el servidor en el puerto indicado en la consola, por defecto `4321`
 
 ---
 
-## 🚀 Despliegue continuo
+## Despliegue continuo
 
 El workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) se dispara en `push` y `pull_request` hacia `master`:
 
@@ -163,7 +163,7 @@ El job necesita `permissions: id-token: write` para autenticar contra Deno Deplo
 
 ---
 
-## 📌 Alcance y limitaciones
+## Alcance y limitaciones
 
 - No hay pruebas automatizadas ni linter configurado.
 - Las URL de las API están fijadas en el código y se repiten en varios componentes.
